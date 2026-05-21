@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 11% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 11% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 11% 15%;
+
+    --primary: 152 69% 31%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 12% 95%;
+    --secondary-foreground: 210 11% 15%;
+
+    --muted: 200 12% 95%;
+    --muted-foreground: 215 14% 55%;
+
+    --accent: 152 69% 31%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 152 69% 31%;
+
+    --radius: 0.75rem;
+
+    /* Chat-specific tokens */
+    --chat-bg: 120 10% 93%;
+    --chat-panel: 0 0% 100%;
+    --bubble-sent: 152 52% 90%;
+    --bubble-sent-foreground: 210 11% 15%;
+    --bubble-received: 0 0% 100%;
+    --bubble-received-foreground: 210 11% 15%;
+    --chat-header: 0 0% 100%;
+    --chat-input-bg: 0 0% 100%;
+    --status-online: 142 71% 45%;
+    --status-ring: 152 69% 31%;
+    --unread-badge: 152 69% 31%;
+    --sidebar-hover: 200 12% 92%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 210 11% 15%;
+    --sidebar-primary: 152 69% 31%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 200 12% 95%;
+    --sidebar-accent-foreground: 210 11% 15%;
+    --sidebar-border: 214 20% 90%;
+    --sidebar-ring: 152 69% 31%;
+  }
+
+  .dark {
+    --background: 222 18% 11%;
+    --foreground: 210 20% 92%;
+
+    --card: 222 18% 14%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 222 18% 14%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 152 69% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 222 14% 18%;
+    --secondary-foreground: 210 20% 92%;
+
+    --muted: 222 14% 18%;
+    --muted-foreground: 215 14% 55%;
+
+    --accent: 152 69% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 20% 92%;
+
+    --border: 222 14% 22%;
+    --input: 222 14% 22%;
+    --ring: 152 69% 36%;
+
+    --chat-bg: 222 18% 8%;
+    --chat-panel: 222 18% 14%;
+    --bubble-sent: 152 30% 20%;
+    --bubble-sent-foreground: 210 20% 92%;
+    --bubble-received: 222 18% 18%;
+    --bubble-received-foreground: 210 20% 92%;
+    --chat-header: 222 18% 14%;
+    --chat-input-bg: 222 18% 14%;
+    --status-online: 142 71% 45%;
+    --status-ring: 152 69% 36%;
+    --unread-badge: 152 69% 36%;
+    --sidebar-hover: 222 14% 20%;
+
+    --sidebar-background: 222 18% 11%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 152 69% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 14% 18%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 222 14% 22%;
+    --sidebar-ring: 152 69% 36%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--muted-foreground) / 0.3) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--muted-foreground) / 0.3);
+    border-radius: 3px;
+  }
+}
